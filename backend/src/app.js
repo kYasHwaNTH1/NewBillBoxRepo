@@ -7,7 +7,7 @@ import User from './models/user.js'
 import jwt from 'jsonwebtoken'
 
 const app = express();
-const func = async()=>{ await mongoose.connect('mongodb+srv://kesagoniyashwanth:xXIXjGRIFMyi1DFa@cluster0.0a3g4.mongodb.net/billbox').then(()=>{
+const func = async()=>{ await mongoose.connect('').then(()=>{
   console.log('Connected to MongoDB');
 }).catch((err)=>{
   console.log('Error connecting to MongoDB',err);
